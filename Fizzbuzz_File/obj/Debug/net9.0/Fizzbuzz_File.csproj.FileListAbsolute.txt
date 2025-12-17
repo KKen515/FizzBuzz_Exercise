@@ -1,0 +1,14 @@
+C:\Users\kken5\Desktop\repos\Fizzbuzz_File\Fizzbuzz_File\bin\Debug\net9.0\Fizzbuzz_File.exe
+C:\Users\kken5\Desktop\repos\Fizzbuzz_File\Fizzbuzz_File\bin\Debug\net9.0\Fizzbuzz_File.deps.json
+C:\Users\kken5\Desktop\repos\Fizzbuzz_File\Fizzbuzz_File\bin\Debug\net9.0\Fizzbuzz_File.runtimeconfig.json
+C:\Users\kken5\Desktop\repos\Fizzbuzz_File\Fizzbuzz_File\bin\Debug\net9.0\Fizzbuzz_File.dll
+C:\Users\kken5\Desktop\repos\Fizzbuzz_File\Fizzbuzz_File\bin\Debug\net9.0\Fizzbuzz_File.pdb
+C:\Users\kken5\Desktop\repos\Fizzbuzz_File\Fizzbuzz_File\obj\Debug\net9.0\Fizzbuzz_File.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kken5\Desktop\repos\Fizzbuzz_File\Fizzbuzz_File\obj\Debug\net9.0\Fizzbuzz_File.AssemblyInfoInputs.cache
+C:\Users\kken5\Desktop\repos\Fizzbuzz_File\Fizzbuzz_File\obj\Debug\net9.0\Fizzbuzz_File.AssemblyInfo.cs
+C:\Users\kken5\Desktop\repos\Fizzbuzz_File\Fizzbuzz_File\obj\Debug\net9.0\Fizzbuzz_File.csproj.CoreCompileInputs.cache
+C:\Users\kken5\Desktop\repos\Fizzbuzz_File\Fizzbuzz_File\obj\Debug\net9.0\Fizzbuzz_File.dll
+C:\Users\kken5\Desktop\repos\Fizzbuzz_File\Fizzbuzz_File\obj\Debug\net9.0\refint\Fizzbuzz_File.dll
+C:\Users\kken5\Desktop\repos\Fizzbuzz_File\Fizzbuzz_File\obj\Debug\net9.0\Fizzbuzz_File.pdb
+C:\Users\kken5\Desktop\repos\Fizzbuzz_File\Fizzbuzz_File\obj\Debug\net9.0\Fizzbuzz_File.genruntimeconfig.cache
+C:\Users\kken5\Desktop\repos\Fizzbuzz_File\Fizzbuzz_File\obj\Debug\net9.0\ref\Fizzbuzz_File.dll

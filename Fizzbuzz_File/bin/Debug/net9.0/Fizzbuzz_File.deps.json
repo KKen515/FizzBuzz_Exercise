@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "Fizzbuzz_File/1.0.0": {
+        "runtime": {
+          "Fizzbuzz_File.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Fizzbuzz_File/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
